@@ -64,3 +64,7 @@ not erase earlier content from history.
 The original Apache License 2.0 text is retained in [LICENSE](LICENSE). Mixly,
 Blockly, Arduino, and external libraries retain their respective authors and
 licenses. Repository organization and maintenance: frostmoon-rui.
+
+## Project notes
+
+- [Electrostatic Detection project entry](https://frostmoonrui.com/en/projects/#electrostatic-detection)
