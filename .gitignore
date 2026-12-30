@@ -1,6 +1,7 @@
 # Keep external distributions, private material, and backups untracked.
 /*
 !/.gitignore
+!/.github/
 !/AGENTS.md
 !/README.md
 !/LICENSE
